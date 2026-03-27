@@ -15,6 +15,7 @@ public class Multiplicacao implements Operacao{
     public String mostrarOperador() {
         return "*";
     }
+    git commit -m "Criando um WebService"
 
     @Override
     public double calcular(double x, double y) {
