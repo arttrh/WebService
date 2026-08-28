@@ -3,8 +3,7 @@ package br.com.senain116.service;
 import jakarta.jws.WebService;
 
 @WebService(endpointInterface = "br.com.senain116.service.Operacao")
-public class Multiplicacao implements Operacao{
-
+public class Multiplicacao implements Operacao {
 
     @Override
     public String mostrarNome() {
@@ -23,6 +22,6 @@ public class Multiplicacao implements Operacao{
 
     @Override
     public String mostrarValor(double x, double y, double r) {
-        return "Resultado da conta: " + mostrarNome() + "Operacao: " + "( " + x + y + " ) E" + mostrarOperador() ;
+        return Operacoes.formatar(mostrarNome(), mostrarOperador(), x, y, r);
     }
 }
